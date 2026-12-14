@@ -1,4 +1,5 @@
 <div align="center">
+**Dépôt archivé (13 déc. 2026).** Remplacé par Alfamous1 : https://github.com/amhanathali/alfamous1
 
 # Alfamous
 
